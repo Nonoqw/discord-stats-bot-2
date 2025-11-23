@@ -1,0 +1,8 @@
+{
+  "token": "TU_TOKEN_DE_DISCORD",
+  "prefix": "&",
+  "youtube_api_key": "TU_API_KEY_DE_YOUTUBE",
+  "youtube_channel_id": "ID_DE_TU_CANAL",
+  "kick_username": "tuusuario",
+  "stats_channel": "ID_DEL_CANAL_DE_VOZ"
+}
